@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Football Quiz</string>
+
+    <!-- Génériques -->
+    <string name="zero">0</string>
+    <string name="one">1</string>
+    <string name="dash">—</string>
+    <string name="question_mark">\?</string>
+    <string name="avatar_placeholder">FQ</string>
+    <string name="timer_placeholder">00:00</string>
+    <string name="fraction">%1$d/%2$d</string>
+    <string name="percent">%1$d %%</string>
+    <string name="score_points">%1$s pts</string>
+    <string name="record_value">Record : %1$s pts</string>
+    <string name="streak_value">Série x%1$d</string>
+    <string name="default_username">Joueur</string>
+    <string name="cd_coins">Pièces</string>
+    <string name="cd_life">Vie</string>
+
+    <!-- Actions -->
+    <string name="action_back">Retour</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_close">Fermer</string>
+    <string name="action_save">Enregistrer</string>
+    <string name="action_quit">Quitter</string>
+    <string name="action_play_now">Jouer maintenant</string>
+    <string name="action_see_all">Tout voir</string>
+    <string name="action_validate">Valider</string>
+    <string name="action_skip">Passer</string>
+    <string name="action_give_up">Je sèche</string>
+    <string name="action_next_question">Question suivante</string>
+    <string name="action_see_results">Voir les résultats</string>
+    <string name="action_replay">Rejouer</string>
+    <string name="action_home">Accueil</string>
+    <string name="action_share">Partager</string>
+    <string name="action_reset">Réinitialiser</string>
+
+    <!-- Rangs -->
+    <string name="rank_rookie">Débutant</string>
+    <string name="rank_amateur">Amateur</string>
+    <string name="rank_semi_pro">Semi-pro</string>
+    <string name="rank_pro">Professionnel</string>
+    <string name="rank_international">International</string>
+    <string name="rank_legend">Légende</string>
+
+    <!-- Niveaux de carte -->
+    <string name="tier_gold">OR</string>
+    <string name="tier_elite">ÉLITE</string>
+    <string name="tier_icon">ICÔNE</string>
+    <string name="tier_gold_plural">Or</string>
+    <string name="tier_elite_plural">Élite</string>
+    <string name="tier_icon_plural">Icônes</string>
+
+    <!-- Cartes -->
+    <string name="card_tier_line">Carte %1$s</string>
+    <string name="card_sub">%1$s %2$s · %3$s · %4$s</string>
+    <string name="card_overall">Note %1$d</string>
+    <string name="card_stats_title">Statistiques</string>
+    <string name="card_touch_hint">Touche la carte et fais-la pivoter</string>
+    <string name="share_card">J\'ai débloqué %1$s (%2$d, carte %3$s) sur Football Quiz !</string>
+    <string name="collection_value">Valeur de la collection : %1$s points de note</string>
+    <string name="sort_rating">Trier : note ↓</string>
+    <string name="sort_name">Trier : A → Z</string>
+
+    <!-- Packs -->
+    <string name="packs_eyebrow">Boutique</string>
+    <string name="packs_title">Packs de cartes</string>
+    <string name="packs_subtitle">Chaque pack contient une carte. Un doublon est converti en pièces.</string>
+    <string name="packs_footer">Les pièces se gagnent en jouant, avec le bonus du jour et les succès. Aucun achat réel.</string>
+    <string name="packs_banner_title">Ouvre des packs</string>
+    <string name="packs_banner_desc">Complète ton album · %1$s pièces disponibles</string>
+    <string name="packs_banner_free">Ton pack de bienvenue t\'attend !</string>
+    <string name="packs_badge_free">1 PACK OFFERT</string>
+    <string name="pack_welcome">Pack Bienvenue</string>
+    <string name="pack_welcome_desc">Offert : une carte Or garantie nouvelle.</string>
+    <string name="pack_gold">Pack Or</string>
+    <string name="pack_gold_desc">Une carte, avec une petite chance d\'Élite ou d\'Icône.</string>
+    <string name="pack_elite">Pack Élite</string>
+    <string name="pack_elite_desc">Les meilleurs joueurs du moment, et une vraie chance d\'Icône.</string>
+    <string name="pack_icon">Pack Icône</string>
+    <string name="pack_icon_desc">Une légende du football garantie.</string>
+    <string name="pack_one_card">1 CARTE</string>
+    <string name="pack_free">Gratuit</string>
+    <string name="pack_not_enough">Il te manque %1$s pièces.</string>
+    <string name="pack_tap_to_open">Touche le pack pour l\'ouvrir</string>
+    <string name="pack_tap_to_skip">Touche pour passer</string>
+    <string name="pack_new_card">Nouvelle carte !</string>
+    <string name="pack_duplicate">Doublon · +%1$d pièces</string>
+    <string name="pack_another">Autre pack</string>
+    <string name="pack_see_card">Voir la carte</string>
+
+    <!-- Accueil -->
+    <string name="home_greeting">Salut !</string>
+    <string name="home_greeting_name">Salut, %1$s</string>
+    <string name="home_rank_line">%1$s · prêt pour un match ?</string>
+    <string name="label_level">Niveau</string>
+    <string name="xp_progress">%1$d / %2$d XP</string>
+    <string name="xp_to_next">Encore %1$d XP pour atteindre le niveau %2$d</string>
+    <string name="home_featured">Mode vedette</string>
+    <string name="home_hero_desc">10 stars masquées, 45 secondes chacune et 3 vies. Combien en trouveras-tu ?</string>
+    <string name="home_hero_first">Aucun record pour l\'instant</string>
+    <string name="home_modes">Modes de jeu</string>
+    <string name="home_my_space">Mon espace</string>
+    <string name="home_footer">Football Quiz · jouable hors ligne</string>
+    <string name="profile_short">Profil &amp; succès</string>
+    <string name="achievements_progress">%1$d/%2$d succès débloqués</string>
+
+    <!-- Bonus du jour -->
+    <string name="daily_title">Bonus du jour</string>
+    <string name="daily_claim">Récupérer</string>
+    <string name="daily_done">Récupéré</string>
+    <string name="daily_available">Jour %1$d de ta série · +%2$d pièces</string>
+    <string name="daily_claimed">Série de %1$d jour(s) · reviens demain</string>
+    <string name="daily_toast">+%1$d pièces ajoutées !</string>
+
+    <!-- Modes -->
+    <string name="modes_eyebrow">Modes de jeu</string>
+    <string name="modes_title">Choisis ton défi</string>
+    <string name="modes_subtitle">Six façons de prouver que tu connais le football. Chaque partie rapporte de l\'XP et des pièces.</string>
+    <string name="modes_footer">Les records sont enregistrés sur cet appareil.</string>
+
+    <string name="mode_mystery">Joueur Mystère</string>
+    <string name="mode_mystery_desc">Retrouve 10 joueurs à partir d\'indices, avec 3 vies.</string>
+    <string name="mode_mystery_tag">Solo · 45 s par joueur</string>
+    <string name="mode_career">Enquête Carrière</string>
+    <string name="mode_career_desc">Démasque le joueur grâce à son parcours. Moins d\'indices, plus de points.</string>
+    <string name="mode_career_tag">Solo · sans chrono</string>
+    <string name="mode_who">Qui suis-je ?</string>
+    <string name="mode_who_desc">Lis les indices et choisis le bon joueur parmi 4.</string>
+    <string name="mode_who_tag">QCM · 15 s</string>
+    <string name="mode_club">Club Mystère</string>
+    <string name="mode_club_desc">Retrouve les clubs où les stars ont joué.</string>
+    <string name="mode_club_tag">QCM · 15 s</string>
+    <string name="mode_sprint">Contre-la-montre</string>
+    <string name="mode_sprint_desc">60 secondes pour enchaîner un maximum de bonnes réponses.</string>
+    <string name="mode_sprint_tag">60 s · −3 s par erreur</string>
+    <string name="mode_duel">Duel</string>
+    <string name="mode_duel_desc">Affronte un ami sur le même téléphone, à tour de rôle.</string>
+    <string name="mode_duel_tag">2 joueurs · local</string>
+
+    <!-- Questions et indices -->
+    <string name="q_who_am_i">Qui suis-je ?</string>
+    <string name="q_career">Quel joueur a eu cette carrière ?</string>
+    <string name="q_club_current">Dans quel club joue actuellement %1$s ?</string>
+    <string name="q_club_career">Dans lequel de ces clubs %1$s a-t-il joué ?</string>
+    <string name="q_nationality">Quelle est la nationalité de %1$s ?</string>
+    <string name="clue_nationality">Nationalité</string>
+    <string name="clue_position">Poste</string>
+    <string name="clue_club">Club actuel</string>
+    <string name="clue_former_clubs">Anciens clubs</string>
+    <string name="clue_birth">Naissance</string>
+    <string name="clue_hint">Indice</string>
+    <string name="label_clues">Indices</string>
+
+    <!-- Partie -->
+    <string name="progress_player">Joueur %1$d sur %2$d</string>
+    <string name="progress_question">Question %1$d sur %2$d</string>
+    <string name="progress_sprint">Question %1$d</string>
+    <string name="progress_duel">Manche %1$d/%2$d · %3$s</string>
+    <string name="mystery_hidden">IDENTITÉ MASQUÉE</string>
+    <string name="mystery_letters">%1$d LETTRES</string>
+    <string name="mystery_input_hint">Nom du joueur…</string>
+    <string name="hints_used">%1$d/%2$d indices utilisés</string>
+    <string name="hint_free">Indice gratuit</string>
+    <string name="hint_paid">Indice · %1$d pièces</string>
+    <string name="hint_none_left">Plus d\'indices</string>
+    <string name="hint_no_coins">Il te faut %1$d pièces (tu en as %2$d).</string>
+    <string name="error_empty_answer">Écris le nom d\'un joueur</string>
+    <string name="error_no_players">Aucun joueur disponible.</string>
+    <string name="error_invalid_mode">Mode de jeu introuvable.</string>
+
+    <string name="feedback_correct_points">Bonne réponse ! +%1$d pts</string>
+    <string name="feedback_found">C\'était bien %1$s ! +%2$d pts</string>
+    <string name="feedback_new_card">Nouvelle carte ajoutée à ta collection</string>
+    <string name="feedback_wrong">Raté ! Il te reste %1$d vie(s).</string>
+    <string name="feedback_close">Tu chauffes ! Vérifie l\'orthographe. %1$d vie(s) restante(s).</string>
+    <string name="feedback_wrong_short">Mauvaise réponse.</string>
+    <string name="feedback_answer_was">La réponse était : %1$s</string>
+    <string name="feedback_duel_point">Point pour %1$s !</string>
+    <string name="career_next_clue">Indice suivant · la question vaudra %1$d pts</string>
+    <string name="career_all_clues">Tous les indices sont révélés</string>
+    <string name="career_wrong_new_clue">Raté ! Un nouvel indice est débloqué.</string>
+    <string name="sprint_penalty">Raté · −%1$d s</string>
+
+    <string name="reason_completed">Défi réussi, bravo !</string>
+    <string name="reason_goal">Objectif : %1$d bonnes réponses pour valider le défi.</string>
+    <string name="reason_no_lives">Plus de vies !</string>
+    <string name="reason_timeout">Temps écoulé !</string>
+    <string name="reason_gave_up">Tu as abandonné cette question.</string>
+    <string name="reason_sprint_won">Plus de %1$d bonnes réponses en une minute, impressionnant !</string>
+    <string name="reason_sprint_lost">Atteins %1$d bonnes réponses pour valider le défi.</string>
+
+    <string name="quit_title">Quitter la partie ?</string>
+    <string name="quit_message">La partie en cours sera perdue et ne rapportera aucune récompense.</string>
+    <string name="skip_last_life_title">Dernière vie</string>
+    <string name="skip_last_life_message">Passer ce joueur te coûtera ta dernière vie et terminera la partie. Continuer ?</string>
+
+    <!-- Duel -->
+    <string name="duel_guest">Invité</string>
+    <string name="duel_turn_eyebrow">Passe le téléphone</string>
+    <string name="duel_turn_title">À %1$s de jouer</string>
+    <string name="duel_turn_desc">Manche %1$d sur %2$d. Le chrono démarre dès que tu es prêt.</string>
+    <string name="duel_ready">Je suis prêt</string>
+    <string name="duel_winner">%1$s remporte le duel !</string>
+    <string name="duel_draw">Égalité parfaite !</string>
+    <string name="duel_final_score">%1$s  %2$s – %3$s  %4$s</string>
+
+    <!-- Résultats -->
+    <string name="result_title_3">Masterclass !</string>
+    <string name="result_title_2">Très beau match !</string>
+    <string name="result_title_1">Pas mal du tout</string>
+    <string name="result_title_0">On remet ça ?</string>
+    <string name="result_title_duel">Fin du duel</string>
+    <string name="result_correct_answers">bonnes réponses</string>
+    <string name="result_sprint_label">bonnes réponses en 60 s</string>
+    <string name="result_best_duel_score">meilleur score</string>
+    <string name="result_new_record">Nouveau record !</string>
+    <string name="result_rewards">Récompenses</string>
+    <string name="result_level_info">Niveau %1$d · %2$d / %3$d XP</string>
+    <string name="result_level_up">Niveau %1$d atteint !</string>
+    <string name="result_reveal">Le joueur mystère était</string>
+    <string name="result_achievements">Succès débloqués · +50 pièces chacun</string>
+    <string name="stat_points">Points</string>
+    <string name="stat_best_streak">Meilleure série</string>
+    <string name="stat_accuracy">Précision</string>
+    <string name="stat_games">Parties</string>
+    <string name="stat_wins">Défis réussis</string>
+    <string name="stat_collection">Collection</string>
+    <string name="stat_coins">Pièces</string>
+    <string name="share_text">J\'ai fait %2$d/%3$d (%4$s pts) en %1$s sur Football Quiz. Tu fais mieux ?</string>
+    <string name="share_sprint">%1$d bonnes réponses en 60 secondes sur Football Quiz. À toi de battre ça !</string>
+    <string name="share_duel">Duel sur Football Quiz : %1$s</string>
+
+    <!-- Collection -->
+    <string name="collection_eyebrow">Album</string>
+    <string name="collection_title">Mes cartes</string>
+    <string name="collection_progress">%1$d / %2$d joueurs</string>
+    <string name="collection_empty_title">Ton album est vide</string>
+    <string name="collection_empty_desc">Lance une partie ou ouvre ton pack de bienvenue pour débloquer tes premières cartes.</string>
+    <string name="filter_all">Tous</string>
+    <string name="filter_locked">À découvrir</string>
+    <string name="card_locked_toast">Trouve ce joueur en partie ou dans un pack pour débloquer sa carte.</string>
+
+    <!-- Profil -->
+    <string name="profile_eyebrow">Mon profil</string>
+    <string name="profile_title">Carrière</string>
+    <string name="profile_rank_level">%1$s · niv. %2$d</string>
+    <string name="profile_level_info">%1$s XP au total · encore %2$d XP pour le niveau %3$d</string>
+    <string name="profile_stats">Statistiques</string>
+    <string name="profile_records">Records par mode</string>
+    <string name="profile_achievements">Succès</string>
+    <string name="profile_edit_name">Modifier le pseudo</string>
+    <string name="profile_name_hint">Ton pseudo</string>
+    <string name="profile_name_empty">Le pseudo ne peut pas être vide.</string>
+
+    <!-- Succès -->
+    <string name="ach_first_game">Coup d\'envoi</string>
+    <string name="ach_first_game_desc">Jouer ta première partie</string>
+    <string name="ach_first_win">Premier trophée</string>
+    <string name="ach_first_win_desc">Réussir un défi</string>
+    <string name="ach_perfect">Sans faute</string>
+    <string name="ach_perfect_desc">Terminer une partie sans aucune erreur</string>
+    <string name="ach_streak5">En feu</string>
+    <string name="ach_streak5_desc">Enchaîner 5 bonnes réponses</string>
+    <string name="ach_streak10">Inarrêtable</string>
+    <string name="ach_streak10_desc">Enchaîner 10 bonnes réponses</string>
+    <string name="ach_sprint15">Éclair</string>
+    <string name="ach_sprint15_desc">15 bonnes réponses en Contre-la-montre</string>
+    <string name="ach_games25">Habitué du stade</string>
+    <string name="ach_games25_desc">Jouer 25 parties</string>
+    <string name="ach_all_modes">Polyvalent</string>
+    <string name="ach_all_modes_desc">Essayer les 6 modes de jeu</string>
+    <string name="ach_collector10">Collectionneur</string>
+    <string name="ach_collector10_desc">Débloquer 10 cartes</string>
+    <string name="ach_collector_all">Encyclopédie</string>
+    <string name="ach_collector_all_desc">Débloquer toutes les cartes</string>
+    <string name="ach_level5">Confirmé</string>
+    <string name="ach_level5_desc">Atteindre le niveau 5</string>
+    <string name="ach_level10">Légende vivante</string>
+    <string name="ach_level10_desc">Atteindre le niveau 10</string>
+
+    <!-- Paramètres -->
+    <string name="settings_eyebrow">Paramètres</string>
+    <string name="settings_title">Préférences</string>
+    <string name="settings_section_game">Jeu</string>
+    <string name="settings_section_profile">Profil</string>
+    <string name="settings_section_data">Données</string>
+    <string name="settings_section_about">À propos</string>
+    <string name="settings_sound">Effets sonores</string>
+    <string name="settings_sound_desc">Bonnes réponses, erreurs, fin du chrono</string>
+    <string name="settings_vibration">Vibrations</string>
+    <string name="settings_vibration_desc">Retour haptique pendant les parties</string>
+    <string name="settings_name">Pseudo</string>
+    <string name="settings_reset">Réinitialiser la progression</string>
+    <string name="settings_reset_desc">XP, pièces, collection, records et succès</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_about_text">Football Quiz fonctionne entièrement hors ligne avec une base locale de joueurs. Les clubs actuels sont mis à jour à chaque version ; les transferts récents peuvent ne pas encore apparaître.</string>
+    <string name="reset_title">Tout réinitialiser ?</string>
+    <string name="reset_message">Ta progression sera définitivement effacée de cet appareil. Cette action est irréversible.</string>
+    <string name="reset_done">Progression réinitialisée.</string>
+</resources>

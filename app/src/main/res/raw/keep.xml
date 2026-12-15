@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Les photos facultatives des joueurs (player_p01, player_p02…) sont chargées par leur nom :
+     on empêche leur suppression lors de la réduction des ressources en version release. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/player_*" />

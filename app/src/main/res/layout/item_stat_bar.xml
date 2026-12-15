@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:minHeight="34dp"
+    android:orientation="horizontal">
+
+    <TextView
+        android:id="@+id/tvStatName"
+        android:layout_width="96dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-medium"
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp" />
+
+    <ProgressBar
+        android:id="@+id/barStat"
+        style="@style/TimeProgress"
+        android:layout_width="0dp"
+        android:layout_height="8dp"
+        android:layout_weight="1"
+        android:max="99" />
+
+    <TextView
+        android:id="@+id/tvStatNumber"
+        android:layout_width="36dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-black"
+        android:gravity="end"
+        android:textColor="@color/text_primary"
+        android:textSize="15sp" />
+</LinearLayout>

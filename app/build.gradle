@@ -1,0 +1,33 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.footballquiz.app'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.footballquiz.app'
+        minSdk 23
+        targetSdk 35
+        versionCode 3
+        versionName '2.1.0'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    // Aucune dépendance externe : l'application n'utilise que le framework Android.
+}

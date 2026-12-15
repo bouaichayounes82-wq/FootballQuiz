@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fonds -->
+    <color name="bg">#070B14</color>
+    <color name="bg_elevated">#0C1320</color>
+    <color name="surface">#111A29</color>
+    <color name="surface2">#182436</color>
+    <color name="surface3">#203047</color>
+    <color name="stroke">#22314A</color>
+    <color name="stroke_strong">#33476A</color>
+
+    <!-- Accents -->
+    <color name="accent">#2EE59D</color>
+    <color name="accent_dark">#14B87C</color>
+    <color name="accent_soft">#1F2EE59D</color>
+    <color name="on_accent">#03140C</color>
+    <color name="gold">#FFC24B</color>
+    <color name="gold_soft">#24FFC24B</color>
+    <color name="danger">#FF5A6E</color>
+    <color name="danger_soft">#24FF5A6E</color>
+    <color name="info">#5AA9FF</color>
+    <color name="info_soft">#245AA9FF</color>
+    <color name="purple">#A084FF</color>
+    <color name="purple_soft">#24A084FF</color>
+    <color name="orange">#FF8A4C</color>
+    <color name="orange_soft">#24FF8A4C</color>
+
+    <!-- Cartes -->
+    <color name="tier_gold">#E6BE55</color>
+    <color name="tier_icon">#F2E6C4</color>
+    <color name="stage_bg">#05070D</color>
+
+    <!-- Texte -->
+    <color name="text_primary">#F3F6FA</color>
+    <color name="text_secondary">#9AA8BC</color>
+    <color name="text_muted">#5F6E84</color>
+
+    <color name="scrim">#E6070B14</color>
+    <color name="ripple_light">#33FFFFFF</color>
+    <color name="ripple_dark">#26000000</color>
+</resources>
