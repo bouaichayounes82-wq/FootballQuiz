@@ -17,7 +17,7 @@ Aucune dépendance externe — uniquement le framework Android.
 | **Contre-la-montre** | 60 s, questions mélangées, −3 s par erreur. |
 | **Duel** | 2 joueurs sur le même téléphone, écran de passage de relais entre chaque manche. |
 
-## Cartes de joueurs et packs (v2.1)
+## Cartes de joueurs et packs
 - **Cartes dessinées en code** (`ui/PlayerCardView`) : écusson, note globale, poste, drapeau, code du club,
   buste stylisé au maillot du club, nom et 6 statistiques (VIT, TIR, PAS, DRI, DEF, PHY ;
   PLO, ARR, DÉG, RÉF, VIT, PLA pour les gardiens). Reflet lumineux animé.
