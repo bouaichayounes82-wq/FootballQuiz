@@ -1,4 +1,4 @@
-# Football Quiz — v2.1 (Android, Java/XML)
+# Football Quiz —  (Android, Java/XML)
 
 Quiz football hors ligne : six modes de jeu, progression, collection de cartes et succès.
 Aucune dépendance externe — uniquement le framework Android.
